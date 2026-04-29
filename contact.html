@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Contact Us | CLSEPA Office Locations</title>
+  <meta name="description" content="Contact Community Legal Services in East Palo Alto. Find office locations, phone numbers, and email addresses."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+  <script src="https://unpkg.com/lucide@0.344.0/dist/umd/lucide.min.js" defer></script>
+  <link rel="stylesheet" href="base.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  
+</head>
+<body>
+  <a href="#main" class="sr-only" style="position:absolute;top:-100%;left:var(--space-4);z-index:100;background:var(--color-primary);color:#fff;padding:.5rem 1rem;border-radius:var(--radius-md)" onfocus="this.style.top='8px'" onblur="this.style.top='-100%'">Skip to main content</a>
+  <!-- Header & footer injected by shared.js -->
+  <main id="main">
+
+    <section class="page-hero" aria-labelledby="con-hero-h">
+      <div class="page-hero-bg"><img src="assets/contact.png" alt="CLSEPA office building exterior" width="1456" height="816" loading="eager"/><div class="page-hero-overlay"></div></div>
+      <div class="page-hero-content container">
+        <div class="hero-badge"><i data-lucide="map-pin" style="width:16px;height:16px"></i> Reach Out</div>
+        <h1 id="con-hero-h">Contact Us</h1>
+        <p class="hero-sub">Whether you need legal assistance or want to volunteer, we would love to hear from you.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT GRID -->
+    <section class="section" aria-labelledby="con-info-h">
+      <div class="container">
+        <div class="grid-2" style="gap:var(--space-12)">
+          <!-- Info -->
+          <div>
+            <h2 id="con-info-h" class="section-title reveal">Our Offices</h2>
+            <div style="display:flex;flex-direction:column;gap:var(--space-6)">
+              <div class="contact-item reveal">
+                <div class="contact-icon"><i data-lucide="map-pin" style="width:20px;height:20px"></i></div>
+                <div><div class="contact-label">Main Office</div><div class="contact-detail">1861 Bay Road<br>East Palo Alto, CA 94303</div></div>
+              </div>
+              <div class="contact-item reveal">
+                <div class="contact-icon"><i data-lucide="map" style="width:20px;height:20px"></i></div>
+                <div><div class="contact-label">Immigration Program Office</div><div class="contact-detail">2117 B University Ave<br>East Palo Alto, CA 94303</div></div>
+              </div>
+              <div class="contact-item reveal">
+                <div class="contact-icon"><i data-lucide="building" style="width:20px;height:20px"></i></div>
+                <div><div class="contact-label">Mountain View Office</div><div class="contact-detail">465 Fairchild Dr, Suite 112<br>Mountain View, CA 94043</div></div>
+              </div>
+              <div class="contact-item reveal">
+                <div class="contact-icon"><i data-lucide="building" style="width:20px;height:20px"></i></div>
+                <div><div class="contact-label">Redwood City Office</div><div class="contact-detail">900 Veterans Blvd, Suite 430<br>Redwood City, CA 94063</div></div>
+              </div>
+              <div class="contact-item reveal">
+                <div class="contact-icon"><i data-lucide="phone" style="width:20px;height:20px"></i></div>
+                <div><div class="contact-label">Phone</div><div class="contact-detail"><a href="tel:+16503266440">(650) 326 6440</a></div></div>
+              </div>
+              <div class="contact-item reveal">
+                <div class="contact-icon"><i data-lucide="mail" style="width:20px;height:20px"></i></div>
+                <div><div class="contact-label">Email</div><div class="contact-detail"><a href="mailto:info@clsepa.org">info@clsepa.org</a></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div>
+            <h2 class="section-title reveal">Send a Message</h2>
+            <form class="form reveal" onsubmit="event.preventDefault();var b=this.querySelector('button');b.textContent='Sent! We will be in touch.';b.style.background='var(--color-accent)';setTimeout(()=>{b.innerHTML='<i data-lucide=&quot;send&quot; style=&quot;width:20px;height:20px&quot;></i> Send Message';b.style.background='';this.reset();if(window.lucide)lucide.createIcons()},3000)">
+              <div class="form-row">
+                <div class="form-group"><label for="fn">First Name</label><input type="text" id="fn" required/></div>
+                <div class="form-group"><label for="ln">Last Name</label><input type="text" id="ln" required/></div>
+              </div>
+              <div class="form-row">
+                <div class="form-group"><label for="em">Email</label><input type="email" id="em" required/></div>
+                <div class="form-group"><label for="ph">Phone</label><input type="tel" id="ph"/></div>
+              </div>
+              <div class="form-group">
+                <label for="subj">Subject</label>
+                <select id="subj"><option value="">Select a topic</option><option>I Need Legal Help</option><option>Immigration Services</option><option>Housing Services</option><option>Economic Advancement</option><option>Volunteer Opportunities</option><option>Donations and Giving</option><option>Other Inquiry</option></select>
+              </div>
+              <div class="form-group"><label for="msg">Message</label><textarea id="msg" rows="4" required></textarea></div>
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%"><i data-lucide="send" style="width:20px;height:20px"></i> Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP PLACEHOLDER -->
+    <section class="section section-alt" style="text-align:center">
+      <div class="container">
+        <div class="reveal" style="background:var(--color-bg);border:1px solid var(--color-divider);border-radius:var(--radius-xl);overflow:hidden">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3164.567!2d-122.143!3d37.459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fb7a4a5e0d131%3A0x6e7a0b7fdd52dd4!2s1861+Bay+Rd%2C+East+Palo+Alto%2C+CA+94303!5e0!3m2!1sen!2sus!4v1" width="100%" height="400" style="border:0;display:block" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map showing CLSEPA main office location"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script src="shared.js"></script>
+</body>
+</html>

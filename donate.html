@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Donate | Support Community Legal Services | CLSEPA</title>
+  <meta name="description" content="Support CLSEPA with a tax deductible donation. Your gift provides free legal services to families in East Palo Alto."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+  <script src="https://unpkg.com/lucide@0.344.0/dist/umd/lucide.min.js" defer></script>
+  <link rel="stylesheet" href="base.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  
+</head>
+<body>
+  <a href="#main" class="sr-only" style="position:absolute;top:-100%;left:var(--space-4);z-index:100;background:var(--color-primary);color:#fff;padding:.5rem 1rem;border-radius:var(--radius-md)" onfocus="this.style.top='8px'" onblur="this.style.top='-100%'">Skip to main content</a>
+  <!-- Header & footer injected by shared.js -->
+  <main id="main">
+
+    <section class="page-hero" aria-labelledby="don-hero-h">
+      <div class="page-hero-bg"><img src="assets/donate.png" alt="Family looking toward a hopeful future" width="1456" height="816" loading="eager"/><div class="page-hero-overlay"></div></div>
+      <div class="page-hero-content container">
+        <div class="hero-badge"><i data-lucide="heart" style="width:16px;height:16px"></i> Make a Difference</div>
+        <h1 id="don-hero-h">Support Our Mission</h1>
+        <p class="hero-sub">Your generous donation helps us provide free legal services to families and individuals who cannot afford an attorney. Every dollar counts.</p>
+      </div>
+    </section>
+
+    <!-- DONATE AMOUNTS -->
+    <section class="section" aria-labelledby="give-h">
+      <div class="container" style="max-width:var(--content-default);text-align:center">
+        <div class="section-header centered reveal">
+          <span class="section-label"><i data-lucide="gift" style="width:16px;height:16px"></i> Give Today</span>
+          <h2 id="give-h" class="section-title">Choose Your Impact</h2>
+          <p class="section-desc">Select an amount below or make a custom donation. All gifts are tax deductible.</p>
+        </div>
+        <div class="donate-amounts reveal">
+          <button class="donate-amt" data-amount="25">$25</button>
+          <button class="donate-amt" data-amount="50">$50</button>
+          <button class="donate-amt active" data-amount="100">$100</button>
+          <button class="donate-amt" data-amount="250">$250</button>
+          <button class="donate-amt" data-amount="500">$500</button>
+          <button class="donate-amt" data-amount="1000">$1,000</button>
+        </div>
+        <div class="reveal">
+          <a href="https://clsepa.org/join_us/donate/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg"><i data-lucide="heart" style="width:20px;height:20px"></i> Donate Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT OF GIVING -->
+    <section class="section section-alt" aria-labelledby="why-h">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label"><i data-lucide="sparkles" style="width:16px;height:16px"></i> Your Impact</span>
+          <h2 id="why-h" class="section-title">What Your Gift Makes Possible</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card reveal" style="text-align:center"><div class="card-icon indigo" style="margin-inline:auto"><i data-lucide="globe" style="width:24px;height:24px"></i></div><h3>$50</h3><p>Covers the cost of filing a critical immigration document that can change a family's future.</p></div>
+          <div class="card reveal" style="text-align:center"><div class="card-icon green" style="margin-inline:auto"><i data-lucide="home" style="width:24px;height:24px"></i></div><h3>$250</h3><p>Helps a tenant facing eviction receive full legal representation and stay in their home.</p></div>
+          <div class="card reveal" style="text-align:center"><div class="card-icon amber" style="margin-inline:auto"><i data-lucide="shield" style="width:24px;height:24px"></i></div><h3>$1,000</h3><p>Sponsors a complete legal case from start to finish, transforming a client's life.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OTHER WAYS TO GIVE -->
+    <section class="section" aria-labelledby="ways-h">
+      <div class="container" style="max-width:var(--content-default)">
+        <div class="section-header centered reveal">
+          <span class="section-label"><i data-lucide="hand-helping" style="width:16px;height:16px"></i> More Ways to Give</span>
+          <h2 id="ways-h" class="section-title">Other Ways to Support CLSEPA</h2>
+        </div>
+        <div class="detail-section reveal">
+          <h2>Mail a Check</h2>
+          <p>Make checks payable to Community Legal Services in East Palo Alto and mail to:<br>1861 Bay Road, East Palo Alto, CA 94303</p>
+          <h2>Planned Giving</h2>
+          <p>Designate CLSEPA as a beneficiary in your will, bequest, life insurance, IRA, or other planned giving vehicles. Contact us at development@clsepa.org to learn more.</p>
+          <h2>Volunteer Your Time</h2>
+          <p>We welcome volunteer attorneys, paralegals, law students, and community volunteers. Contact us at info@clsepa.org for volunteer opportunities.</p>
+          <h2>Donate Your Vehicle</h2>
+          <p>Turn your unwanted vehicle into a tax deduction and support free legal services. Contact us for details.</p>
+          <p style="margin-top:var(--space-6);font-weight:600;color:var(--color-text)">Tax Identification Number: 22 3866910</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script src="shared.js"></script>
+</body>
+</html>
